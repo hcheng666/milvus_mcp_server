@@ -1,0 +1,31 @@
+{
+  "name": "milvus_mcp_server",
+  "version": "1.0.0",
+  "description": "MCP Server for Milvus vector database operations with built-in embedding support",
+  "main": "dist/index.js",
+  "bin": {
+    "milvus-mcp-server": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": [
+    "mcp",
+    "milvus",
+    "vector-database",
+    "embedding",
+    "semantic-search"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@zilliz/milvus2-sdk-node": "^2.6.10",
+    "commander": "^14.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "typescript": "^6.0.2"
+  }
+}
